@@ -1,0 +1,21 @@
+{
+  "epochs": 50,
+  "batch_size": 8,
+  "lr": 0.001,
+  "n_windows": 15,
+  "hidden_dim": 64,
+  "dropout": 0.3,
+  "val_split": 0.15,
+  "train_dir": "dataset\\TRAIN",
+  "device": "cpu",
+  "num_rois": 116,
+  "edge_top_k": 10,
+  "gat_heads": 4,
+  "gat_layers": 2,
+  "num_attention_layers": 2,
+  "transformer_heads": 4,
+  "noise_std_frac": 0.1,
+  "noise_min_std": 0.01,
+  "best_dynamic_val_f1": 0.6567164179104478,
+  "best_static_val_f1": 0.8472622478386168
+}
